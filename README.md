@@ -18,6 +18,8 @@
 
 </div>
 
+> **Zucchiniii's fork.** It adds its own patches on top of the original. [FORK.md](FORK.md) lists them, says where each one lives, and shows how to add more.
+
 ## About
 
 **NuvioTV** is a native **tvOS (Apple TV)** port of [Nuvio](https://github.com/NuvioMedia/NuvioMobile). It brings Stremio addons, catalogs, watch progress, collections, cloud library, debrid and Trakt into the living room through an interface made for the **tvOS focus engine** and **Siri Remote**.

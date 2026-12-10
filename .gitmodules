@@ -1,4 +1,4 @@
 [submodule "NuvioMobile"]
 	path = NuvioMobile
-	url = https://github.com/youngchris29-art/NuvioMobile.git
-	branch = tvos-shared-extraction
+	url = https://github.com/Zucchiniii/NuvioMobile.git
+	branch = zucchiniii

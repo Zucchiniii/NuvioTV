@@ -16,7 +16,7 @@ Zucchiniii's fork of [NuvioTV](https://github.com/youngchris29-art/NuvioTV). It 
 |---|---|
 | Settings › Player › Use Apple TV caption style (Aether, off by default). On, Aether's text subtitles look the way Apple TV Settings › Accessibility › Subtitles & Captioning › Style sets them. Also offered to the original as [youngchris29-art/NuvioMobile#6](https://github.com/youngchris29-art/NuvioMobile/pull/6). | NuvioMobile |
 | A video above 60 fps switches the TV to a rate that divides it evenly: 120 fps plays at 60 Hz instead of 24 Hz. | AetherEngine |
-| With Use Apple TV caption style on, Aether's picture subtitles (PGS, DVB, DVD) follow its Text Size, shrink with the picture on a wide film as its text does, and stay on the line the disc puts them on. | NuvioMobile |
+| With Use Apple TV caption style on, Aether's picture subtitles (PGS, DVB, DVD) follow its Text Size, shrink with the picture on a wide film as its text does, and stay on the line the disc puts them on. Also offered to the original as [youngchris29-art/NuvioMobile#7](https://github.com/youngchris29-art/NuvioMobile/pull/7). | NuvioMobile |
 
 ## Clone
 

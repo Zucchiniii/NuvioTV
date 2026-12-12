@@ -14,9 +14,9 @@ Zucchiniii's fork of [NuvioTV](https://github.com/youngchris29-art/NuvioTV). It 
 
 | Patch | Repo |
 |---|---|
-| With Aether on, text subtitles look the way Apple TV Settings › Accessibility › Subtitles & Captioning › Style sets them. Also offered to the original as [youngchris29-art/NuvioMobile#6](https://github.com/youngchris29-art/NuvioMobile/pull/6). | NuvioMobile |
+| Settings › Player › Use Apple TV caption style (Aether, off by default). On, Aether's text subtitles look the way Apple TV Settings › Accessibility › Subtitles & Captioning › Style sets them. Also offered to the original as [youngchris29-art/NuvioMobile#6](https://github.com/youngchris29-art/NuvioMobile/pull/6). | NuvioMobile |
 | A video above 60 fps switches the TV to a rate that divides it evenly: 120 fps plays at 60 Hz instead of 24 Hz. | AetherEngine |
-| With Aether on, picture subtitles (PGS, DVB, DVD) follow the same Text Size as text subtitles. On a wide film they shrink with the picture, as text does, and they stay on the line the disc puts them on. | NuvioMobile |
+| With Use Apple TV caption style on, Aether's picture subtitles (PGS, DVB, DVD) follow its Text Size, shrink with the picture on a wide film as its text does, and stay on the line the disc puts them on. | NuvioMobile |
 
 ## Clone
 
@@ -46,7 +46,7 @@ git remote add upstream https://github.com/youngchris29-art/NuvioTV.git
 
 ## Take updates from the original
 
-- App: in `NuvioMobile/`, `git fetch upstream`, then `git rebase upstream/tvos-shared-extraction` on `zucchiniii`, and `git push --force-with-lease origin zucchiniii`.
+- App: in `NuvioMobile/`, `git fetch upstream`, then `git rebase upstream/tvos-shared-extraction` on `zucchiniii`, and `git push --force-with-lease origin zucchiniii`. Once the original merges PR 6, the rebase drops that commit; if it stops on a conflict there instead, `git rebase --skip` keeps the original's version.
 - Engine: when the original app moves to a newer engine release, rebase `nuvio` onto that tag (`git rebase --onto <new tag> 7.71.2 nuvio`) and push it the same way.
 - This folder: `git pull upstream main`. Keep this fork's `.gitmodules` URL and branch if the merge asks.
 
